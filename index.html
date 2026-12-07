@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Gurpreet Singh Saini — Senior / Staff AI Engineer | Agentic AI &amp; Enterprise Architecture</title>
+  <meta name="description" content="Senior / Staff AI Engineer with 12+ years of experience in enterprise software architecture, cloud-native distributed systems, and production multi-agent AI platforms." />
+  <meta property="og:title" content="Gurpreet Singh Saini — Senior / Staff AI Engineer | Agentic AI &amp; Enterprise Architecture" />
+  <meta property="og:description" content="Agentic AI, Production LLMOps &amp; Enterprise Architecture | 12+ Years Experience" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://gurpreet-s-saini.github.io" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="icon" href="https://gurpreet-s-saini.github.io/favicon.ico?v=3" sizes="32x32" />
+  <link rel="icon" type="image/svg+xml" href="https://gurpreet-s-saini.github.io/favicon.svg?v=3" />
+  <link rel="icon" type="image/png" href="https://gurpreet-s-saini.github.io/favicon-32x32.png?v=3" sizes="32x32" />
+  <link rel="apple-touch-icon" href="https://gurpreet-s-saini.github.io/apple-touch-icon.png?v=3" sizes="180x180" />
+
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --ink: #0f172a;
+      --ink-secondary: #334155;
+      --muted: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-hover: #115e59;
+      --accent-soft: rgba(15, 118, 110, 0.08);
+      --accent-border: rgba(15, 118, 110, 0.22);
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 10px 30px -10px rgba(15, 23, 42, 0.08);
+      --nav-bg: rgba(248, 250, 252, 0.82);
+      --grid-line: rgba(15, 23, 42, 0.035);
+      --radius: 14px;
+      --radius-sm: 8px;
+      --max-w: 1080px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-alt: #1e293b;
+      --ink: #f8fafc;
+      --ink-secondary: #cbd5e1;
+      --muted: #94a3b8;
+      --border: #1f2937;
+      --accent: #2dd4bf;
+      --accent-hover: #5eead4;
+      --accent-soft: rgba(45, 212, 191, 0.1);
+      --accent-border: rgba(45, 212, 191, 0.25);
+      --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+      --shadow-md: 0 14px 36px -12px rgba(0, 0, 0, 0.55);
+      --nav-bg: rgba(11, 17, 32, 0.82);
+      --grid-line: rgba(148, 163, 184, 0.05);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 14px;
+    }
+    body {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg);
+      background-image:
+        linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+        linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+      background-size: 40px 40px;
+      color: var(--ink);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      transition: background-color 0.25s ease, color 0.25s ease;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: var(--max-w); margin: 0 auto; padding: 0 24px; }
+
+    /* Navigation */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--nav-bg);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 16px;
+    }
+    .brand {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-weight: 800;
+      font-size: 1.05rem;
+      letter-spacing: -0.02em;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 9px;
+      background: var(--accent);
+      color: var(--bg);
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 22px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .nav-links a:hover { color: var(--ink); }
+    .nav-actions { display: flex; align-items: center; gap: 10px; }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.875rem;
+      font-weight: 600;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      font-family: inherit;
+    }
+    .btn-primary { background: var(--accent); color: #ffffff; }
+    [data-theme="dark"] .btn-primary { color: #0b1120; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-1px); }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+    .btn-secondary:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-1px); }
+
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      padding: 0;
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .icon-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+    /* Hero */
+    .hero { padding: 64px 0 40px; }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr 240px;
+      gap: 48px;
+      align-items: center;
+    }
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 4px var(--accent-soft);
+    }
+    h1 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: clamp(2.1rem, 4.2vw, 3.1rem);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      margin-bottom: 12px;
+    }
+    .hero-role {
+      font-size: clamp(1.05rem, 1.8vw, 1.25rem);
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 18px;
+    }
+    .hero-summary {
+      font-size: 1rem;
+      color: var(--ink-secondary);
+      max-width: 68ch;
+      margin-bottom: 24px;
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 20px;
+      font-size: 0.875rem;
+      color: var(--muted);
+      margin-bottom: 26px;
+    }
+    .hero-meta span, .hero-meta a {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero-meta a:hover { color: var(--accent); }
+    .hero-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+
+    .photo-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .photo-frame {
+      width: 220px;
+      height: 256px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      box-shadow: var(--shadow-md);
+      padding: 6px;
+    }
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 14px;
+      display: block;
+    }
+    .photo-badge {
+      margin-top: -16px;
+      z-index: 2;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    /* Metrics Bento */
+    .metrics { padding: 12px 0 48px; }
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(6, 1fr);
+      gap: 14px;
+    }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+    .metric-card:hover { border-color: var(--accent-border); transform: translateY(-2px); }
+    .metric-val {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.15;
+      margin-bottom: 6px;
+    }
+    .metric-label {
+      font-size: 0.78rem;
+      color: var(--muted);
+      line-height: 1.35;
+      font-weight: 500;
+    }
+
+    /* Section Commons */
+    section { padding: 48px 0; }
+    section[id], footer[id] { scroll-margin-top: 84px; }
+    .section-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-kicker {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.75rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+    h2 {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+    .skill-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .skill-card.featured {
+      border-color: var(--accent-border);
+      background: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 45%);
+    }
+    .skill-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+    }
+    .skill-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 7px; }
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 5px 10px;
+      border-radius: 7px;
+      background: var(--surface-alt);
+      color: var(--ink-secondary);
+      border: 1px solid var(--border);
+    }
+
+    /* Experience Timeline */
+    .timeline { display: flex; flex-direction: column; gap: 22px; }
+    .exp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+      position: relative;
+      transition: border-color 0.2s ease;
+    }
+    .exp-card.current { border-left: 4px solid var(--accent); }
+    .exp-card:hover { border-color: var(--accent-border); }
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+    .exp-role {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.18rem;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .exp-official {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    .exp-company {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: var(--accent);
+      margin-top: 2px;
+    }
+    .exp-date {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--muted);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      padding: 5px 11px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .exp-meta {
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      padding-bottom: 12px;
+      border-bottom: 1px dashed var(--border);
+    }
+    .exp-meta strong { color: var(--ink-secondary); }
+    .exp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .exp-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 0.93rem;
+      color: var(--ink-secondary);
+    }
+    .exp-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+    .exp-list strong { color: var(--ink); font-weight: 600; }
+
+    /* Project Card */
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--accent-border);
+      background-image: linear-gradient(180deg, var(--accent-soft) 0%, var(--surface) 40%);
+      border-radius: var(--radius);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    .project-desc {
+      font-size: 0.95rem;
+      color: var(--ink-secondary);
+      margin-bottom: 16px;
+    }
+
+    /* Awards & Education Split */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 22px;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 26px;
+      box-shadow: var(--shadow-sm);
+    }
+    .award-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 12px 0 18px;
+    }
+    .award-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+    }
+    .edu-block { margin-bottom: 8px; }
+    .edu-degree { font-weight: 700; font-size: 1rem; color: var(--ink); }
+    .edu-school { font-size: 0.9rem; color: var(--accent); font-weight: 600; margin-top: 4px; }
+    .edu-note { font-size: 0.84rem; color: var(--muted); margin-top: 4px; }
+
+    /* Footer / Contact */
+    .footer {
+      margin-top: 32px;
+      border-top: 1px solid var(--border);
+      background: var(--surface);
+      padding: 44px 0 36px;
+    }
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 24px;
+    }
+    .footer-title {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+    .footer-sub { font-size: 0.9rem; color: var(--muted); }
+    .footer-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+    .footer-bottom {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: var(--ink);
+      color: var(--bg);
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 100;
+    }
+    .toast.show { opacity: 1; transform: translateY(0); }
+
+    /* Scroll Reveal */
+    .reveal { opacity: 0; transform: translateY(16px); transition: opacity 0.5s ease, transform 0.5s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Responsive */
+    @media (max-width: 960px) {
+      .metrics-grid { grid-template-columns: repeat(3, 1fr); }
+      .split-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .nav-inner { height: 60px; gap: 10px; }
+      .brand { font-size: 0.95rem; gap: 8px; }
+      .brand-mark { width: 28px; height: 28px; font-size: 0.78rem; }
+      .nav-actions { gap: 8px; }
+      .nav .icon-btn { width: 34px; height: 34px; }
+      .nav .btn {
+        padding: 7px 11px;
+        font-size: 0.78rem;
+        gap: 5px;
+        white-space: nowrap;
+      }
+      .nav .btn svg { width: 13px; height: 13px; }
+
+      .hero { padding: 36px 0 28px; }
+      .hero-grid { grid-template-columns: 1fr; gap: 24px; }
+      .photo-card {
+        order: -1;
+        align-items: center;
+        margin: 0 auto;
+      }
+      .photo-frame { width: 148px; height: 172px; border-radius: 16px; }
+      .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+      .skills-grid { grid-template-columns: 1fr; }
+      .exp-card, .project-card { padding: 20px; }
+    }
+
+    /* Print Support */
+    @media print {
+      body { background: #fff; color: #000; }
+      .nav, .hero-cta, .footer-actions, .toast { display: none !important; }
+      .reveal { opacity: 1 !important; transform: none !important; }
+      .exp-card, .project-card, .skill-card, .metric-card, .panel { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Navigation -->
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">GS</span>
+        <span>Gurpreet Singh Saini</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#impact">Impact</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#recognition">Recognition</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Toggle dark mode" title="Toggle dark/light theme">
+          <svg id="themeIcon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="./Gurpreet-Singh-Saini-Resume.pdf" download class="btn btn-primary">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          Resume PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            Senior / Staff AI Engineer · 12+ Years Experience
+          </div>
+          <h1>Gurpreet Singh Saini</h1>
+          <p class="hero-role">Agentic AI, Production LLMOps &amp; Enterprise Architecture</p>
+          <p class="hero-summary">
+            Senior engineering professional with 12+ years of experience in enterprise software architecture and development, including 2 years in Generative AI and agentic systems. Led the architecture and production delivery of a multi-agent AI solution for enterprise financial reporting—adopted by 200+ users with a 90% task success rate—bridging LLM orchestration, enterprise tool integration, AI reliability, and cloud-native distributed systems.
+          </p>
+
+          <div class="hero-meta">
+            <span>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Gurugram (Gurgaon), Haryana, India
+            </span>
+            <a href="mailto:gurpreet.s.saini@outlook.com" id="copyEmailLink" title="Click to copy email">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              gurpreet.s.saini@outlook.com
+            </a>
+          </div>
+
+          <div class="hero-cta">
+            <a href="https://www.linkedin.com/in/gurpreetssaini/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              LinkedIn
+            </a>
+            <a href="https://github.com/gurpreet-s-saini" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              GitHub
+            </a>
+            <button type="button" class="btn btn-secondary" id="copyEmailBtn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy Email
+            </button>
+          </div>
+        </div>
+
+        <div class="photo-card">
+          <div class="photo-frame">
+            <img src="./passport.jpg" alt="Gurpreet Singh Saini" loading="eager" />
+          </div>
+          <div class="photo-badge">Amex · Tech Lead</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Metrics -->
+    <section id="impact" class="metrics">
+      <div class="container">
+        <div class="metrics-grid reveal">
+          <div class="metric-card">
+            <div class="metric-val">90%</div>
+            <div class="metric-label">Task Success Rate on Multi-Agent AI Platform</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">200+</div>
+            <div class="metric-label">Enterprise AI Users &amp; 30%+ Effort Reduction</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">3–10m</div>
+            <div class="metric-label">Report Creation Time (Down from 30+ min)</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">99.99%</div>
+            <div class="metric-label">Availability Across 70,000+ Daily Files</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">1,000+</div>
+            <div class="metric-label">Sustained TPS with 35% Lower p95 Latency</div>
+          </div>
+          <div class="metric-card">
+            <div class="metric-val">15+</div>
+            <div class="metric-label">Services Migrated OpenShift → GCP (-25% Cost)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Technical Stack</div>
+            <h2>Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card featured reveal">
+            <div class="skill-title">
+              <span class="skill-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M16 14H8a4 4 0 0 0-4 4v2h16v-2a4 4 0 0 0-4-4z"/></svg>
+              </span>
+              AI Engineering
+            </div>
+            <div class="tag-list">
+              <span class="tag">Python</span>
+              <span class="tag">LangGraph</span>
+              <span class="tag">LangChain</span>
+              <span class="tag">LLMs (GPT-5, Gemini Flash)</span>
+              <span class="tag">Multi-Agent Orchestration</span>
+              <span class="tag">ReAct</span>
+              <span class="tag">Model Context Protocol (MCP)</span>
+              <span class="tag">RAG</span>
+              <span class="tag">Vector Databases</span>
+              <span class="tag">Reranking</span>
+              <span class="tag">Redis Memory</span>
+              <span class="tag">Human-in-the-Loop (HITL)</span>
+              <span class="tag">Text-to-SQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card featured reveal">
+            <div class="skill-title">
+              <span class="skill-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </span>
+              Production AI &amp; LLMOps
+            </div>
+            <div class="tag-list">
+              <span class="tag">Agent Evaluation</span>
+              <span class="tag">OpenTelemetry</span>
+              <span class="tag">Grafana</span>
+              <span class="tag">LLM Cost &amp; Token Monitoring</span>
+              <span class="tag">Model Fallback</span>
+              <span class="tag">Token Compression</span>
+              <span class="tag">TTL Caching</span>
+              <span class="tag">Retries &amp; Timeouts</span>
+              <span class="tag">Prompt-Injection Defense</span>
+              <span class="tag">PII Redaction</span>
+              <span class="tag">SQL Validation</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-title">
+              <span class="skill-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </span>
+              Full-Stack &amp; Architecture
+            </div>
+            <div class="tag-list">
+              <span class="tag">Java</span>
+              <span class="tag">Eclipse Vert.x</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">Spring Cloud</span>
+              <span class="tag">Spring Security</span>
+              <span class="tag">React</span>
+              <span class="tag">TypeScript</span>
+              <span class="tag">Angular</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">OAuth 2.0</span>
+              <span class="tag">Microservices</span>
+              <span class="tag">Distributed Systems</span>
+              <span class="tag">Reactive Architecture</span>
+              <span class="tag">API Governance</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-title">
+              <span class="skill-icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              </span>
+              Cloud &amp; Data
+            </div>
+            <div class="tag-list">
+              <span class="tag">GCP (Cloud Run, Dataflow, Dataproc)</span>
+              <span class="tag">AWS</span>
+              <span class="tag">Azure</span>
+              <span class="tag">Kubernetes</span>
+              <span class="tag">Docker</span>
+              <span class="tag">OpenShift</span>
+              <span class="tag">CI/CD</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Oracle SQL</span>
+              <span class="tag">Redis</span>
+              <span class="tag">MongoDB</span>
+              <span class="tag">Kafka</span>
+              <span class="tag">MQTT</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Experience -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Career Trajectory</div>
+            <h2>Professional Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="exp-card current reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Senior Engineer <span class="exp-official">(Technical Lead)</span></div>
+                <div class="exp-company">American Express</div>
+              </div>
+              <span class="exp-date">Jun 2022 – Present</span>
+            </div>
+            <div class="exp-meta">
+              <strong>Platform:</strong> MyData &nbsp;·&nbsp; <strong>Domain:</strong> Enterprise Financial Reporting &amp; Data Delivery
+            </div>
+            <ul class="exp-list">
+              <li><strong>Conversational AI Delivery:</strong> Initiated and led the architecture and production delivery of a conversational AI solution on Google Cloud Run, leading 3 engineers and partnering with 3 API integration engineers—reaching 200+ users and reducing manual effort by 30%+.</li>
+              <li><strong>Multi-Agent &amp; MCP Architecture:</strong> Designed a supervisor-led multi-agent architecture using Python, LangGraph, LangChain, GPT-5, and Gemini Flash, with 7 agent roles, 20+ MCP tools, and 4+ resources for CRUD operations, search, reporting, and predictive analytics.</li>
+              <li><strong>AI-Assisted Workflow Acceleration:</strong> Reduced typical report request creation time from 30+ minutes to 3–10 minutes through AI-assisted field prefilling and user verification, supporting natural-language and PDF/DOCX inputs, ReAct-based discovery of missing information, and Redis-backed user context.</li>
+              <li><strong>RAG Pipelines:</strong> Led delivery of retrieval-augmented generation (RAG) workflows using document chunking, vector retrieval, and reranking to support context-grounded responses.</li>
+              <li><strong>LLM Cost Optimization &amp; Reliability:</strong> Led LLM cost optimization and reliability work using model fallback, token compression, strict TTL-based response caching, retries, and timeouts while monitoring inference costs to assess optimization.</li>
+              <li><strong>AI Security &amp; Governed Text-to-SQL:</strong> Led implementation of prompt-injection defenses, PII redaction, and governed text-to-SQL workflows combining parser validation, read-only query restrictions, role-based data access, and human approval for submissions and custom reports.</li>
+              <li><strong>Agent Evaluation &amp; Observability:</strong> Evaluated agent workflows against task completion criteria (90% success rate); monitored traces, token usage, failures, and MCP tool calls using OpenTelemetry and Grafana.</li>
+              <li><strong>Enterprise Data Platform Governance:</strong> Owned architecture and API governance for 10+ components of a financial data platform serving 1,000+ users and generating 70,000+ files daily through GCP Dataflow and Dataproc, with 99.99% platform availability.</li>
+              <li><strong>Reactive Services &amp; Mentorship:</strong> Engineered reactive Java/Vert.x services backed by PostgreSQL and Redis sustaining 1,000+ TPS and reducing p95 API latency by 35%; led React/TypeScript integration and mentored 6+ engineers.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Principal Engineer</div>
+                <div class="exp-company">Hughes Systique Corporation</div>
+              </div>
+              <span class="exp-date">Mar 2021 – Jun 2022</span>
+            </div>
+            <div class="exp-meta">
+              <strong>Platform:</strong> DSS Satellite Services &nbsp;·&nbsp; <strong>Domain:</strong> Telecom &amp; Networking
+            </div>
+            <ul class="exp-list">
+              <li><strong>Cloud Migration:</strong> Led migration of 15+ services from on-premises Red Hat OpenShift to GCP using the Strangler pattern, reducing infrastructure overhead by 25%.</li>
+              <li><strong>High-Availability Networking:</strong> Designed automated WAN failover between LTE and satellite networks, maintaining 99.95% connectivity uptime across consumer and enterprise services.</li>
+              <li><strong>API Design &amp; CI/CD:</strong> Designed network-management REST APIs, guided Angular UI development, automated Docker/OpenShift CI/CD, and mentored engineers through architecture and code reviews.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Senior Software Engineer</div>
+                <div class="exp-company">Siemens Technology India</div>
+              </div>
+              <span class="exp-date">Nov 2020 – Mar 2021</span>
+            </div>
+            <div class="exp-meta">
+              <strong>Platform:</strong> Sensformer &nbsp;·&nbsp; <strong>Domain:</strong> Industrial IoT &amp; Energy
+            </div>
+            <ul class="exp-list">
+              <li><strong>Technical Leadership:</strong> Led a team of 4 engineers in designing and delivering industrial IoT services for transformer fault detection and diagnostics.</li>
+              <li><strong>Diagnostics &amp; Monitoring:</strong> Designed diagnostic REST APIs and consolidated microservice monitoring with interactive visualizations to support fault detection and diagnostics.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Software Developer</div>
+                <div class="exp-company">SITA</div>
+              </div>
+              <span class="exp-date">Feb 2019 – Nov 2020</span>
+            </div>
+            <div class="exp-meta">
+              <strong>Platform:</strong> Bag Journey &nbsp;·&nbsp; <strong>Domain:</strong> Global Aviation
+            </div>
+            <ul class="exp-list">
+              <li><strong>Throughput Optimization:</strong> Increased baggage-tracking service throughput by 40% by redesigning backend REST APIs with asynchronous execution, batch processing, and fewer database round trips.</li>
+            </ul>
+          </article>
+
+          <article class="exp-card reveal">
+            <div class="exp-header">
+              <div>
+                <div class="exp-role">Senior Software Engineer / Software Engineer</div>
+                <div class="exp-company">Hughes Systique Corporation</div>
+              </div>
+              <span class="exp-date">Oct 2014 – Feb 2019</span>
+            </div>
+            <div class="exp-meta">
+              <strong>Scope:</strong> Industrial IoT, Network Management &amp; Captive Portal Solutions
+            </div>
+            <ul class="exp-list">
+              <li><strong>Industrial IoT on AWS:</strong> Developed AWS-hosted Spring Boot microservices with MQTT and sharded MongoDB to support 10,000+ connected IoT devices.</li>
+              <li><strong>Captive Portal &amp; Security:</strong> Designed captive portal APIs and Angular UI integrations for usage monitoring and MAC-address fraud detection, integrating firewall, DNS, and DHCP services.</li>
+              <li><strong>Enterprise Modernization:</strong> Modernized legacy Struts applications into Spring/Hibernate REST services secured with Spring Security and OAuth 2.0, and upgraded network-management visualizations.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal AI Project -->
+    <section id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Featured Build</div>
+            <h2>Personal AI Project</h2>
+          </div>
+        </div>
+
+        <article class="project-card reveal">
+          <div class="project-header">
+            <div>
+              <div class="exp-role">AI Mentor</div>
+              <div class="exp-company">Full-Stack AI Interview Preparation Platform</div>
+            </div>
+            <a href="https://github.com/gurpreet-s-saini/ai-mentor" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/></svg>
+              View on GitHub
+            </a>
+          </div>
+          <p class="project-desc">
+            Developed a full-stack AI interview preparation platform featuring personalized study plans, mock interviews, response scoring, and progress tracking, with multi-provider LLM integration across Gemini, OpenAI, and Anthropic.
+          </p>
+          <div class="tag-list">
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Express</span>
+            <span class="tag">Gemini</span>
+            <span class="tag">OpenAI</span>
+            <span class="tag">Anthropic</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Awards & Education -->
+    <section id="recognition">
+      <div class="container">
+        <div class="section-head reveal">
+          <div>
+            <div class="section-kicker">Credentials</div>
+            <h2>Awards &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel reveal">
+            <h3 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; margin-bottom: 6px;">American Express — Recognition</h3>
+            <p style="font-size: 0.88rem; color: var(--muted);">Recognized for sustained technical leadership, architecture governance, and organizational impact.</p>
+            <div class="award-badges">
+              <span class="award-pill">★ Best Performer</span>
+              <span class="award-pill">★ Best Productivity</span>
+              <span class="award-pill">★ Enterprise Contributor</span>
+              <span class="award-pill">★ Best Mentor</span>
+            </div>
+
+            <h3 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; margin: 20px 0 10px;">Additional Honors</h3>
+            <ul class="exp-list">
+              <li><strong>Work Excellence</strong> awards across enterprise engagements.</li>
+              <li><strong>Team of the Year</strong> collective delivery honor.</li>
+              <li><strong>Hackathon Awards</strong> for rapid prototyping and innovation.</li>
+            </ul>
+          </div>
+
+          <div class="panel reveal">
+            <h3 style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.05rem; margin-bottom: 14px;">Education</h3>
+            <div class="edu-block">
+              <div class="edu-degree">Bachelor of Technology (B.Tech), Computer Science</div>
+              <div class="edu-school">Maharshi Dayanand University</div>
+              <div class="edu-note">2010 – 2014</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer / Contact -->
+  <footer id="contact" class="footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-title">Let's Connect</div>
+          <div class="footer-sub">Available for Senior / Staff AI Engineer, Technical Lead &amp; Architecture discussions.</div>
+        </div>
+        <div class="footer-actions">
+          <a href="mailto:gurpreet.s.saini@outlook.com" class="btn btn-primary">gurpreet.s.saini@outlook.com</a>
+          <a href="https://www.linkedin.com/in/gurpreetssaini/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+          <a href="https://github.com/gurpreet-s-saini" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Gurpreet Singh Saini · Gurugram, Haryana, India</span>
+        <span>resume.gurpreet.online</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard</div>
+
+  <script>
+    // Dynamic copyright year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Theme toggle with localStorage persistence
+    const root = document.documentElement;
+    const toggleBtn = document.getElementById('themeToggle');
+    const themeIcon = document.getElementById('themeIcon');
+
+    const sunSVG = '<circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>';
+    const moonSVG = '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+
+    function applyTheme(theme) {
+      root.setAttribute('data-theme', theme);
+      themeIcon.innerHTML = theme === 'dark' ? sunSVG : moonSVG;
+      localStorage.setItem('theme', theme);
+    }
+
+    const savedTheme = localStorage.getItem('theme') ||
+      (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+    applyTheme(savedTheme);
+
+    toggleBtn.addEventListener('click', () => {
+      applyTheme(root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
+    });
+
+    // Click-to-copy email
+    const toast = document.getElementById('toast');
+    function copyEmail(e) {
+      if (e) e.preventDefault();
+      navigator.clipboard.writeText('gurpreet.s.saini@outlook.com').then(() => {
+        toast.classList.add('show');
+        setTimeout(() => toast.classList.remove('show'), 2200);
+      });
+    }
+    document.getElementById('copyEmailBtn').addEventListener('click', copyEmail);
+    document.getElementById('copyEmailLink').addEventListener('click', copyEmail);
+
+    // Subtle scroll-reveal animation
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
